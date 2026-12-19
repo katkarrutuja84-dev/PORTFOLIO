@@ -1,0 +1,6 @@
+{
+  "name": "Darius Cole | Pro Basketball Portfolio",
+  "description": "An editorial sports portfolio showcasing Darius Cole's basketball identity, career statistics, achievements, highlights, and editable athlete profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
